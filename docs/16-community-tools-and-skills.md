@@ -51,6 +51,7 @@ Review upstream files before use and pin them to a commit if they become externa
 | [1clawAI/muse-connector](https://github.com/1clawAI/muse-connector) | 1Claw approvals, portfolio and agent activity as a custom connector |
 | [Nsilswal/Porter](https://github.com/Nsilswal/Porter) | Unified service-booking MCP connector |
 | [marvo-bd/muse-commerce-mcp](https://github.com/marvo-bd/muse-commerce-mcp) | MCP bridge to retail inventory and checkout |
+| [wa2agent](https://wa2agent.link) | Free, encrypted WhatsApp access for your AI agent. Muse reads new messages from the WhatsApp chats and groups you pick, with the text kept encrypted. Add `https://wa2agent.link/mcp` as a custom connector ([Muse setup guide](https://wa2agent.link/connect/muse)) |
 
 Hosted MCP servers people connect to Muse as custom connectors (third-party guide, with the vendor's own interest in the first entry): Parallel (web search and fetch), Zapier, Notion, Todoist, GitHub, Home Assistant. See [14](14-integrations.md).
 
