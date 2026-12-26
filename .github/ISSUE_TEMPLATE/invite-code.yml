@@ -1,0 +1,57 @@
+name: Invite code sharing or availability report
+description: Submit a free public Muse code or report a code's status.
+title: "[Invite code] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [directory](https://github.com/iamaanahmad/everything-muse/blob/main/INVITE_CODES.md) and existing issues first.
+        Never submit passwords, verification codes, API keys, private invitations or paid offers.
+  - type: dropdown
+    id: request
+    attributes:
+      label: Submission type
+      options:
+        - Share a code
+        - Report a working code
+        - Report an unavailable code
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Public invite code
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Report date (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: input
+    id: uses
+    attributes:
+      label: Remaining uses (if known)
+      placeholder: "Unknown"
+  - type: textarea
+    id: details
+    attributes:
+      label: Offer details or status report
+      description: Include relevant eligibility, redemption results, restrictions or a source without personal information.
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Referral disclosure
+      description: Say whether you or someone associated with you receives a reward, or write "Not applicable" for a status report.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Community guidelines
+      options:
+        - label: I checked for duplicates and am not sharing a paid offer or private credential.
+          required: true
+        - label: If submitting a new code, I am authorized to share it publicly and understand it may be listed in the directory.
+          required: true

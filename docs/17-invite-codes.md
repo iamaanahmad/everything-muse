@@ -1,30 +1,30 @@
 # Muse Invite Codes and Free Tokens
 
-Muse is free with a usage limit that refreshes. New accounts can sometimes redeem a referral or invite code for a promotional token bonus. Community catalogs describe offers of up to 1 billion tokens, with the note that eligibility and amounts vary and you should confirm the current terms in the app.
+Muse offers free usage with limits that may refresh. Eligible new accounts may also be able to redeem referral or invite codes for promotional tokens.
 
-## Codes shared for this repo
+## Find community invite codes
 
-```
-XPFWDQ
-SZ04U3
-IYW1X4
-V9I6NG
-EN8HD4
-```
+Browse the [community invite code directory](../INVITE_CODES.md) for codes, contributor attribution, dated availability reports and status. Codes are not guaranteed to work, and referrers may receive a bonus.
 
-Notes:
-- I could not test these codes. They were supplied by the repo owner, and Meta doesn't publish a list of valid codes, so treat them as **unverified**.
-- Invite and referral codes are usually single-use or capped and can expire. If one fails, try the next.
-- Codes generally apply to **new accounts** in a supported region (US and Canada at launch, 18+).
-- Referral links and codes may credit the person who shared them. Say so if you pass them on.
+Community submissions describe offers of up to 1 billion tokens per eligible referral and a 48-hour redemption window for newly joined users. Those details are **community-reported**, not independently verified. Confirm the current terms in your account.
 
 ## How to redeem
 
-The redeem field's exact location isn't documented in the Meta pages I read. Look during sign-up or onboarding, and under Settings in the Muse app or at muse.ai, for an invite, referral or promo field. If you can't find one, ask Muse in chat where to enter an invite code.
+The exact redemption path was not confirmed in the official sources reviewed for this guide. Community contributors report these paths:
+
+- **Muse app:** Settings → Redeem referral code (wording may vary).
+- **Web:** [muse.ai](https://muse.ai) → Settings → General → Usage → Redeem invite code.
+
+If these options are missing, check the current app interface, offer eligibility, region and onboarding instructions. The promotion may not be available to your account.
+
+Sources: community reports [#2](https://github.com/iamaanahmad/everything-muse/issues/2), [#4](https://github.com/iamaanahmad/everything-muse/issues/4) and [#5](https://github.com/iamaanahmad/everything-muse/issues/5). An [independent multilingual redemption guide](https://junsean68.github.io/muse-invite-code-guide/) was also submitted in #5; it contains the submitter's family's referral codes and has not been independently audited.
 
 ## Check before you rely on it
 
-- Read the offer terms shown in the app before you enter anything.
-- Never pay anyone for a code, and never share your login to "claim" tokens. Scams around AI invite codes are common.
-- Tokens from a promotion may expire or reset, so don't plan a project around them.
-- Free usage is a limit on tokens per week for the free tier, and paid plans raise it. See [01](01-what-is-muse.md).
+- Read the offer terms in the app. Eligibility, region, token amount, expiration and usage caps may vary.
+- Never pay anyone for a code or share your password, verification codes or credentials.
+- Tokens from a promotion may expire or reset; do not plan a project around them.
+- If a code fails, check eligibility and the error message rather than repeatedly attempting redemption.
+- For general availability and plans, see [What is Meta Muse?](01-what-is-muse.md).
+
+To submit a code or report one that is unavailable, use the [invite-code issue form](https://github.com/iamaanahmad/everything-muse/issues/new?template=invite-code.yml).
