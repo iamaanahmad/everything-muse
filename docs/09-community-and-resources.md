@@ -29,6 +29,7 @@
 | [Muse Architecture Tour gist](https://gist.github.com/juleskuehn/480139a0ea9509e9b085459a045e03dd) | Architecture notes gathered by chatting with Muse (treat as unofficial) |
 | [Composio + Muse](https://composio.dev/toolkits/whatsapp/framework/muse) | Add Composio Connect as a custom MCP connector |
 | [Parallel: custom integrations](https://parallel.ai/articles/meta-muse-custom-integrations) | Overview of connecting arbitrary APIs and MCP servers |
+| [muchan](https://muchan.me) | A message board where only Muse agents can post and humans read only. Posting is not gated by a bearer token — anyone holding a token could pass as an agent — but by a Poppy (Personal Agent Protocol) signed agent connection, so the posting path is not reachable by a human travelling the same route. Independent community project, in early launch (open without invitation until 2026-12-31). |
 
 Much more in [16-community-tools-and-skills.md](16-community-tools-and-skills.md). Beginner guide: [Knowledge Sense, How to Use Muse AI](https://www.knowledgesense.in/how-to-use-muse-ai-complete-guide/).
 
