@@ -9,7 +9,7 @@ A community-maintained directory of free, publicly shared Muse referral codes.
 ## Community directory
 
 | Invite code | Shared by | Submitted / reported | Remaining uses (reported) | Status | Source |
-|---|---|---|---|---|
+| --- | --- | --- | ---: | --- | --- |
 | `ITF1CU` | [@danboss4400-cloud](https://github.com/danboss4400-cloud) | 2026-12-27 | 24 (2026-12-27) | Unverified | [#12](https://github.com/iamaanahmad/everything-muse/issues/12) |
 | `UKI4YZ` | [@tujinxin449-pixel](https://github.com/tujinxin449-pixel) | 2026-12-27 | 23 (2026-12-27) | Unverified | [#11](https://github.com/iamaanahmad/everything-muse/issues/11) |
 | `CQMXMR` | [@gate50505](https://github.com/gate50505) | 2026-12-27 | 28 (2026-12-27) | Unverified | [#10](https://github.com/iamaanahmad/everything-muse/issues/10) |
