@@ -9,7 +9,12 @@ A community-maintained directory of free, publicly shared Muse referral codes.
 ## Community directory
 
 | Invite code | Shared by | Submitted / reported | Remaining uses (reported) | Status | Source |
-|---|---|---|---|---|---|
+|---|---|---|---|---|
+| `ITF1CU` | [@danboss4400-cloud](https://github.com/danboss4400-cloud) | 2026-12-27 | 24 (2026-12-27) | Unverified | [#12](https://github.com/iamaanahmad/everything-muse/issues/12) |
+| `UKI4YZ` | [@tujinxin449-pixel](https://github.com/tujinxin449-pixel) | 2026-12-27 | 23 (2026-12-27) | Unverified | [#11](https://github.com/iamaanahmad/everything-muse/issues/11) |
+| `CQMXMR` | [@gate50505](https://github.com/gate50505) | 2026-12-27 | 28 (2026-12-27) | Unverified | [#10](https://github.com/iamaanahmad/everything-muse/issues/10) |
+| `WQOEKG` | [@whucheng](https://github.com/whucheng) | 2026-12-27 | 3 (2026-12-27) | Unverified | [#9](https://github.com/iamaanahmad/everything-muse/issues/9) |
+| `B8GXX7` | [@qintengyi](https://github.com/qintengyi) | 2026-12-27 | 28 (2026-12-27) | Unverified | [#8](https://github.com/iamaanahmad/everything-muse/issues/8) |
 | `FLDXWY` | [@techgrur](https://github.com/techgrur) | 2026-12-25 | 30 (2026-12-25) | Unverified | [#4](https://github.com/iamaanahmad/everything-muse/issues/4) |
 | `6BPMP8` | [@laizhi066-cloud](https://github.com/laizhi066-cloud) | 2026-12-22 | Unknown | Unverified | [#2](https://github.com/iamaanahmad/everything-muse/issues/2) |
 | `T0AFGR` | [@Ttsc58](https://github.com/Ttsc58) | 2026-12-20 | Unknown | Unverified | [#1](https://github.com/iamaanahmad/everything-muse/pull/1) |
@@ -19,7 +24,7 @@ A community-maintained directory of free, publicly shared Muse referral codes.
 | `V9I6NG` | Repository owner | Unknown | Unknown | Unverified | Original repository guide |
 | `EN8HD4` | Repository owner | Unknown | Unknown | Unverified | Original repository guide |
 
-Counts are historical reports, not a live inventory. A closed issue or PR does not establish whether its code is valid.
+Counts and dates are supplied by contributors, not a live inventory. Dates refer to the reported date (or submission date when no report date was supplied). All invite codes are community-reported. A closed issue or PR does not establish whether its code is valid.
 
 ### Status definitions
 

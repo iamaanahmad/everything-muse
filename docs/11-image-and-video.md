@@ -1,6 +1,6 @@
 # Muse Image and Video Generation: Muse App, Meta AI Vibes and Image API
 
-Three separate routes. Pick by where you work.
+Three separate routes. Pick by where you work. **Official source cited:** The Model API pricing below is from the original [image generation documentation](https://dev.meta.ai/docs/image-generation) research and is not a live price check.
 
 | Route | Who | Image | Video |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Tips:
 
 ## Muse Image (model)
 
-Meta's first in-house image model, announced 7 July 2026. Per third-party coverage it follows instructions closely, edits precisely, blends multiple references, uses search for real places and products, and can run code to make charts and QR codes. It was free in the Meta AI app, Instagram Stories (US at launch) and WhatsApp (limited countries), with usage caps. Images carry an invisible Content Seal watermark, and a detection page exists at meta.ai/identification *(third party)*. An Instagram feature that generated images from public profiles was removed on 10 July 2026 *(third party)*. To limit reuse of your posts, review Instagram's "Sharing and reuse" settings.
+Meta's first in-house image model, announced 7 July 2026. **Community-reported:** Per third-party coverage it follows instructions closely, edits precisely, blends multiple references, uses search for real places and products, and can run code to make charts and QR codes. It was free in the Meta AI app, Instagram Stories (US at launch) and WhatsApp (limited countries), with usage caps. Images carry an invisible Content Seal watermark, and a detection page exists at meta.ai/identification *(third party)*. An Instagram feature that generated images from public profiles was removed on 10 July 2026 *(third party)*. To limit reuse of your posts, review Instagram's "Sharing and reuse" settings.
 
 ## Meta AI and Vibes (video for creators)
 
@@ -36,7 +36,7 @@ Prompt pattern that works: subject + action + setting + extra background + style
 
 ## Developers: Muse Image API
 
-Docs: [Image generation](https://dev.meta.ai/docs/image-generation). Model `muse-image-1.0`, flat **$0.01 per generated image**, billed only for images returned.
+**Official source cited (historical pricing):** [Image generation](https://dev.meta.ai/docs/image-generation). Model `muse-image-1.0`, flat **$0.01 per generated image**, billed only for images returned.
 
 | Need | Use |
 |---|---|

@@ -4,13 +4,15 @@ Inference API for Meta's Muse family. Docs: [dev.meta.ai/docs](https://dev.meta.
 
 ## Models
 
+**Official source cited:** [Meta Model API documentation](https://dev.meta.ai/docs/overview), as referenced in the original research. Model availability, context sizes and rates are subject to change; check the current model and pricing pages before use.
+
 | Model | ID | Use for |
 |---|---|---|
 | **Muse Wonder** | `muse-wonder-1.0` | Most capable. Complex software engineering, long-horizon agentic work, sub-agent delegation. 1M-token context. |
 | **Muse Spark** | `muse-spark-1.3` (also `1.2`, `1.1`; `-contributor` variants for 1.3/1.2) | Agentic and coding work at scale. Parallel tool calls, streamed tool arguments, reasoning carried across turns. 1,048,576-token context. |
 | **Muse Ember** | `muse-ember-1.0` | Efficient execution: sub-agent tasks, routing, bulk processing. Same request body as Spark at lower price. Max output 524,288. |
 | **Muse Image** | `muse-image-1.0` | Image generation and multi-turn editing. `/v1/images/generations`, `/v1/images/edits` |
-| **Muse Voice Transcribe** | `muse-voice-transcribe-1.0` | Speech to text. Streaming (`wss://api.meta.ai/v1/asr/realtime`) and file (`POST /v1/asr/transcribe`). Diarization, endpointing, keyword biasing, 25 languages. $0.18/hour. Turn-level timestamps only. |
+| **Muse Voice Transcribe** | `muse-voice-transcribe-1.0` | Speech to text. Streaming (`wss://api.meta.ai/v1/asr/realtime`) and file (`POST /v1/asr/transcribe`). Diarization, endpointing, keyword biasing, 25 languages. $0.18/hour (historical rate; check current pricing). Turn-level timestamps only. |
 | **SAM 3.1** | `sam-3.1` | Open-weight segmentation of images and video from a text prompt. Boxes and masks. |
 | **Muse Spark Open** | self-hosted | Open weights. 816B MoE, 42B active. Text, image, audio, video in; text out. BF16/NVFP4 checkpoints, serve with SGLang or vLLM. |
 | **Muse Glimmer** | self-hosted | Open weights, Apache 2.0, distilled from Spark for local/edge. vLLM, SGLang, llama.cpp, ExecuTorch. |
@@ -23,7 +25,7 @@ Pick a model: let Wonder or Spark plan, and Ember handle volume. Switching Spark
 |---|---|
 | Base URL | `https://api.meta.ai/v1` |
 | Auth | `Authorization: Bearer $MODEL_API_KEY` |
-| Pricing | Pay-as-you-go. See [Pricing and rate limits](https://dev.meta.ai/docs/overview) |
+| Pricing | **Official source cited:** Pay-as-you-go. See [Pricing and rate limits](https://dev.meta.ai/docs/overview) |
 | Spark modes | Standard and **Contributor** (discounted, reported as involving training use of your data, so read the terms before enabling) |
 
 ## API surfaces (same models, same auth)

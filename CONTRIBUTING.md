@@ -7,7 +7,7 @@ Thanks for helping improve this independent community guide to Meta Muse and its
 - Search existing issues and pull requests before submitting.
 - Prefer official documentation and link directly to the source when available.
 - Include dates for time-sensitive claims (pricing, availability, limits, model names).
-- Mark unconfirmed claims as **UNVERIFIED** or **community-reported**; do not invent schemas, endpoints or capabilities.
+- Label evidence consistently: **Official source cited** for claims with linked official documentation, **Community-reported** for contributor or third-party claims, and **Unverified** for claims without sufficient confirmation. Do not describe historical source citations as live verification or invent schemas, endpoints or capabilities. See the [source and verification policy](README.md#source-and-verification-policy).
 - Disclose affiliations and any benefit you receive from a linked resource.
 - Do not submit secrets, credentials, personal data, spam, misleading claims or unsafe code.
 - Keep pull requests focused. Explain what changed, why, and how you checked it.

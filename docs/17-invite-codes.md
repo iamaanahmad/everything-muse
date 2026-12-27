@@ -6,18 +6,18 @@ Muse offers free usage with limits that may refresh. Eligible new accounts may a
 
 Browse the [community invite code directory](../INVITE_CODES.md) for codes, contributor attribution, dated availability reports and status. Codes are not guaranteed to work, and referrers may receive a bonus.
 
-Community submissions describe offers of up to 1 billion tokens per eligible referral and a 48-hour redemption window for newly joined users. Those details are **community-reported**, not independently verified. Confirm the current terms in your account.
+**Community-reported:** Community submissions describe offers of up to 1 billion tokens per eligible referral and a 48-hour redemption window for newly joined users. Those details are **community-reported**, not independently verified. Confirm the current terms in your account.
 
 ## How to redeem
 
-The exact redemption path was not confirmed in the official sources reviewed for this guide. Community contributors report these paths:
+**Community-reported:** The exact redemption path was not confirmed in the official sources reviewed for this guide. Community contributors report these paths:
 
 - **Muse app:** Settings → Redeem referral code (wording may vary).
 - **Web:** [muse.ai](https://muse.ai) → Settings → General → Usage → Redeem invite code.
 
 If these options are missing, check the current app interface, offer eligibility, region and onboarding instructions. The promotion may not be available to your account.
 
-Sources: community reports [#2](https://github.com/iamaanahmad/everything-muse/issues/2), [#4](https://github.com/iamaanahmad/everything-muse/issues/4) and [#5](https://github.com/iamaanahmad/everything-muse/issues/5). An [independent multilingual redemption guide](https://junsean68.github.io/muse-invite-code-guide/) was also submitted in #5; it contains the submitter's family's referral codes and has not been independently audited.
+Sources: community reports [#2](https://github.com/iamaanahmad/everything-muse/issues/2), [#4](https://github.com/iamaanahmad/everything-muse/issues/4) and [#5](https://github.com/iamaanahmad/everything-muse/issues/5). An [independent multilingual redemption guide](https://junsean68.github.io/muse-invite-code-guide/) was also submitted in #5; it contains the submitter's family's referral codes and has not been independently audited. This is a community resource, not an official Meta guide. Opening a referral link alone may not redeem the code; contributors report that manual entry is required. Check the offer screen for the actual terms, including token expiry.
 
 ## Check before you rely on it
 

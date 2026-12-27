@@ -28,11 +28,15 @@ Source: [muse.ai/business](https://muse.ai/business).
 
 ## Availability
 
+**Official source cited (historical):** [Launch announcement](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) and [business page](https://muse.ai/business). Current regional availability is not independently confirmed.
+
 - Launched in the US. The business page says the US and Canada, ages 18+. Meta is expanding market by market with no stated dates. Check [muse.ai](https://muse.ai/) for your region.
 - Announced: Muse on AI glasses, and a Muse Charm device (the Help Center mentions Charm and says it works with the free tier).
-- Not every site allows Muse. A third-party catalog reports Amazon blocked Muse shopping (Axios, 21 Sep 2026). Muse should not try to bypass a site's access decision.
+- **Community-reported:** Not every site allows Muse. A third-party catalog reports Amazon blocked Muse shopping (Axios, 21 Sep 2026). Muse should not try to bypass a site's access decision.
 
 ## Plans (as of the Help Center page)
+
+**Official source cited (historical):** [Meta subscription Help Center](https://www.meta.com/help/subscriptions/1021145227643680/). The figures below are from the original research, not a live pricing check.
 
 | Plan | Price | Allowance |
 |---|---|---|
