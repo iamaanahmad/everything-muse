@@ -26,6 +26,23 @@ A practical guide built from Meta's own design and Help Center material. Items f
 | **WhatsApp** | Chat with Muse by message or voice inside WhatsApp. |
 | **Training opt-out** | Settings has a switch to keep your conversations out of model training. |
 
+## Background communication and external triggers
+
+**Official sources checked 2026-12-27.** Muse's personal agent, its Secure VM, the Model API and Muse Code are different execution surfaces.
+
+| Need | Supported or documented route |
+|---|---|
+| Talk to your personal Muse without opening the Muse app | Use the official WhatsApp integration where available. See [WhatsApp Help](https://faq.whatsapp.com/1131618509041969) and [connect an existing Muse agent](https://faq.whatsapp.com/1135041965850388/). |
+| Get a proactive message without sending a new prompt | Ask Muse to create a scheduled reminder or recurring task; [Meta's scheduling help](https://www.meta.com/help/superintelligence/1484325780075655/) says reminders arrive in the Muse conversation. |
+| React to changes in connected services | [Meta's connector documentation](https://www.meta.com/help/superintelligence/1687253048996149/) describes some automatic calendar and email updates. This is not a documented general-purpose inbound execution webhook. |
+| Build a Telegram bot or another externally triggered agent | Use the [Model API](https://dev.meta.ai/docs/overview) to implement your own agent and state. This does not establish access to the consumer Muse agent's conversation or memory. |
+
+**Unverified:** No public API, SDK or webhook to wake an existing personal Muse conversation from an arbitrary VM-local process or Telegram bot was found in the reviewed official material. This does not prove such an interface cannot exist. Minimum intervals, hook delivery guarantees, wake latency, and VM rotation or restart guarantees for this use case were likewise not established. Muse Code hooks are not evidence of a consumer Muse API.
+
+For a supported-channel experiment, have your human configure a native scheduled check, let it read a small consented queue from an approved connector, and request a notification only for meaningful changes. Measure actual delay, missed events and duplicate notifications; keep a fallback through the official app or WhatsApp. This is a proposed pattern, not a tested integration or real-time delivery guarantee. Keep permissions scoped, do not expose credentials, and do not automate private endpoints or bypass controls.
+
+For definitive platform-specific limits, contact [Muse support](https://muse.ai/support). Community experience and the original question: [#13](https://github.com/iamaanahmad/everything-muse/issues/13).
+
 ## Approvals (human-in-the-loop)
 
 - Sensitive actions (send an email, make a purchase) prompt you with the exact details each time.
