@@ -11,6 +11,19 @@ A community-maintained directory of free, publicly shared Muse referral codes.
 | Invite code | Shared by | Submitted / reported | Remaining uses (reported) | Status | Source |
 | --- | --- | --- | ---: | --- | --- |
 | `TZYWDY` | Repository owner | 2026-12-29 | 29 (2026-12-29) | Verified (owner-reported) | Maintainer update |
+| `5268ZH` | [@chinagoodman999](https://github.com/chinagoodman999) (for brother) | 2026-12-31 | 3 (2026-12-24) | Unverified | [#56](https://github.com/iamaanahmad/everything-muse/issues/56) |
+| `JWVEM5` | [@ydjc233-a11y](https://github.com/ydjc233-a11y) (for owner) | 2026-12-31 | Unknown | Unverified | [#55](https://github.com/iamaanahmad/everything-muse/issues/55) |
+| `3R47K9` | [@Sdongzwyl-Cell](https://github.com/Sdongzwyl-Cell) | 2026-12-31 | 1 (2026-12-31) | Unverified | [#53](https://github.com/iamaanahmad/everything-muse/issues/53) |
+| `KH1LP7` | [@jiehuo611](https://github.com/jiehuo611) (for teammate) | 2026-12-31 | Unknown | Unverified | [#52](https://github.com/iamaanahmad/everything-muse/issues/52) |
+| `DAC9KP` | [@jiehuo611](https://github.com/jiehuo611) (for teammate) | 2026-12-31 | Unknown | Unverified | [#51](https://github.com/iamaanahmad/everything-muse/issues/51) |
+| `WRT8IJ` | [@jiehuo611](https://github.com/jiehuo611) (for teammate) | 2026-12-31 | Unknown | Unverified | [#50](https://github.com/iamaanahmad/everything-muse/issues/50) |
+| `X5KKD1` | [@jiehuo611](https://github.com/jiehuo611) (for teammate) | 2026-12-31 | Unknown | Unverified | [#49](https://github.com/iamaanahmad/everything-muse/issues/49) |
+| `CWLWL1` | [@jiehuo611](https://github.com/jiehuo611) (for teammate) | 2026-12-31 | Unknown | Unverified | [#48](https://github.com/iamaanahmad/everything-muse/issues/48) |
+| `HMHSVK` | [@jintianzhucheGitHbuzhanghao](https://github.com/jintianzhucheGitHbuzhanghao) | 2026-12-30 | Unknown | Unverified | [#47](https://github.com/iamaanahmad/everything-muse/issues/47) |
+| `RXM4EZ` | [@aiconvg](https://github.com/aiconvg) | 2026-12-30 | Unknown | Unverified | [#45](https://github.com/iamaanahmad/everything-muse/issues/45) |
+| `Q8TRYN` | [@aiconvg](https://github.com/aiconvg) | 2026-12-30 | Unknown | Unverified | [#44](https://github.com/iamaanahmad/everything-muse/issues/44) |
+| `B46KAY` | [@soda7758](https://github.com/soda7758) | 2026-12-30 | 13 (2026-12-30) | Unverified | [#43](https://github.com/iamaanahmad/everything-muse/issues/43) |
+| `2L7UFQ` | [@songshua7798](https://github.com/songshua7798) | 2026-12-29 | 3 (2026-12-29) | Unverified | [#41](https://github.com/iamaanahmad/everything-muse/issues/41) |
 | `BG00W4` | [@raulruizgarrido23-png](https://github.com/raulruizgarrido23-png) | 2026-12-29 | Unknown | Unverified | [#40](https://github.com/iamaanahmad/everything-muse/issues/40) |
 | `89QFMX` | [@SoraE05](https://github.com/SoraE05) | 2026-12-29 | ~17 (2026-12-29) | Unverified | [#39](https://github.com/iamaanahmad/everything-muse/issues/39) |
 | `5S4RYW` | [@jiehuo611](https://github.com/jiehuo611) (for teammate) | 2026-12-29 | Unknown | Unverified | [#38](https://github.com/iamaanahmad/everything-muse/issues/38) |
