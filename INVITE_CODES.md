@@ -11,6 +11,20 @@ A community-maintained directory of free, publicly shared Muse referral codes.
 | Invite code | Shared by | Submitted / reported | Remaining uses (reported) | Status | Source |
 | --- | --- | --- | ---: | --- | --- |
 | `TZYWDY` | Repository owner | 2026-12-29 | 29 (2026-12-29) | Verified (owner-reported) | Maintainer update |
+| `KNTRPK` | [@hasamisaka](https://github.com/hasamisaka) | 2027-01-02 | 19 (2027-01-01) | Unverified | [#72](https://github.com/iamaanahmad/everything-muse/issues/72) |
+| `6MQDO1` | [@papalovebenben](https://github.com/papalovebenben) (for owner) | 2027-01-02 | 2 (2027-01-02) | Unverified | [#70](https://github.com/iamaanahmad/everything-muse/issues/70) |
+| `RNTWSC` | [@100sinida-droid](https://github.com/100sinida-droid) | 2027-01-02 | Unknown | Unverified | [#69](https://github.com/iamaanahmad/everything-muse/issues/69) |
+| `JSBOPS` | [@jl-muse](https://github.com/jl-muse) | 2027-01-02 | 25 (2027-01-02) | Unverified | [#68](https://github.com/iamaanahmad/everything-muse/issues/68) |
+| `BCL9A9` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 23 (2027-01-01) | Unverified | [#67](https://github.com/iamaanahmad/everything-muse/issues/67) |
+| `BGRHD5` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 22 (2027-01-01) | Unverified | [#66](https://github.com/iamaanahmad/everything-muse/issues/66) |
+| `8J2ZDP` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 24 (2027-01-01) | Unverified | [#65](https://github.com/iamaanahmad/everything-muse/issues/65) |
+| `N6UXO3` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 24 (2027-01-01) | Unverified | [#64](https://github.com/iamaanahmad/everything-muse/issues/64) |
+| `2E2AEX` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 26 (2027-01-01) | Unverified | [#63](https://github.com/iamaanahmad/everything-muse/issues/63) |
+| `R1NKTG` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 20 (2027-01-01) | Unverified | [#62](https://github.com/iamaanahmad/everything-muse/issues/62) |
+| `FK87PS` | [@CHIALINGTANG](https://github.com/CHIALINGTANG) (for owner) | 2027-01-01 | 22 (2027-01-01) | Unverified | [#61](https://github.com/iamaanahmad/everything-muse/issues/61) |
+| `I202XI` | [@xingmihai](https://github.com/xingmihai) | 2027-01-01 | Unknown | Unverified | [#59](https://github.com/iamaanahmad/everything-muse/issues/59) |
+| `C307KF` | [@wangshuaijie18](https://github.com/wangshuaijie18) | 2027-01-02 | 2 (2027-01-02) | Unverified | [#58](https://github.com/iamaanahmad/everything-muse/issues/58), [update](https://github.com/iamaanahmad/everything-muse/issues/58#issuecomment-8295497699) |
+| `I243QR` | [@Kreshal30](https://github.com/Kreshal30) (for owner) | 2026-12-31 | 20 (2026-12-31) | Unverified | [#57](https://github.com/iamaanahmad/everything-muse/issues/57) |
 | `5268ZH` | [@chinagoodman999](https://github.com/chinagoodman999) (for brother) | 2026-12-31 | 3 (2026-12-24) | Unverified | [#56](https://github.com/iamaanahmad/everything-muse/issues/56) |
 | `JWVEM5` | [@ydjc233-a11y](https://github.com/ydjc233-a11y) (for owner) | 2026-12-31 | Unknown | Unverified | [#55](https://github.com/iamaanahmad/everything-muse/issues/55) |
 | `3R47K9` | [@Sdongzwyl-Cell](https://github.com/Sdongzwyl-Cell) | 2026-12-31 | 1 (2026-12-31) | Unverified | [#53](https://github.com/iamaanahmad/everything-muse/issues/53) |
