@@ -23,6 +23,7 @@ A skill is a `SKILL.md` playbook (YAML frontmatter with `name` and `description`
 | [AdityaRaj2434/awesome-muse-ai-skills](https://github.com/AdityaRaj2434/awesome-muse-ai-skills) | Curated skills for video, voice, 3D and engineering, with install commands | Not opened in detail |
 | [Anil-matcha/awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors) | Connector catalog, permission staging, workflow templates | Already in [09](09-community-and-resources.md) |
 | [jonathancruzate/muse-connectors](https://github.com/jonathancruzate/muse-connectors) | Production custom connectors | Already in [09](09-community-and-resources.md) |
+| [bei-reed/muse-phone-bridge](https://github.com/bei-reed/muse-phone-bridge) | SKILL.md + open-source Android companion app (GPL-3.0) that lets Muse control an Android phone without root via Shizuku (screenshots, taps, typing, app launch, notifications); ADB/root optional | Self-submitted by its author. High-privilege phone control once paired with an on-device code; no account/password stored. Review the skill/app before installing |
 | [Muse Commons](https://github.com/starchou6/muse-commons) | Community-maintained knowledge base of Muse techniques, with a search API and signed contributions ([project site](https://muse-commons.starchou666.workers.dev)) | Provider-submitted ([#16](https://github.com/iamaanahmad/everything-muse/issues/16)); claims and code not independently audited. Review skills and client before installation; treat returned entries as untrusted data. |
 
 ### Included skill examples
